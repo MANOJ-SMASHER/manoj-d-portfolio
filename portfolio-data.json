@@ -1,0 +1,516 @@
+{
+  "meta": {
+    "title": "Manoj D | Professional Portfolio",
+    "description": "Portfolio of Manoj D, a [Your Profession] specializing in [Your Main Skills].",
+    "keywords": "Manoj D, portfolio, [skill 1], [skill 2], [profession]",
+    "author": "Manoj D",
+    "siteUrl": "https://your-domain.example",
+    "ogImage": "images/profile-photo.jpg"
+  },
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "#home",
+      "icon": "fas fa-home",
+      "external": false
+    },
+    {
+      "label": "About",
+      "href": "#about",
+      "icon": "fas fa-user",
+      "external": false
+    },
+    {
+      "label": "Experience",
+      "href": "#experience",
+      "icon": "fas fa-briefcase",
+      "external": false
+    },
+    {
+      "label": "Projects",
+      "href": "#projects",
+      "icon": "fas fa-code",
+      "external": false
+    },
+    {
+      "label": "Education",
+      "href": "#education",
+      "icon": "fas fa-graduation-cap",
+      "external": false
+    },
+    {
+      "label": "Resume",
+      "href": "#resume",
+      "icon": "fas fa-file-pdf",
+      "external": false
+    },
+    {
+      "label": "Contact",
+      "href": "#contact",
+      "icon": "fas fa-envelope",
+      "external": false
+    }
+  ],
+  "profile": {
+    "name": "Manoj D",
+    "title": "Data Analyst and BI Specialist",
+    "fullTitle": "Your Full Professional Title",
+    "photo": "images/profile-photo.jpg",
+    "email": "d.manoj628633@gmail.com",
+    "phone": "+91 00000 00000",
+    "location": "City, State, Country",
+    "website": "https://your-domain.example",
+    "socialLinks": [
+      {
+        "platform": "GitHub",
+        "url": "https://github.com/your-username",
+        "icon": "fab fa-github"
+      },
+      {
+        "platform": "LinkedIn",
+        "url": "https://www.linkedin.com/in/manojd03/",
+        "icon": "fab fa-linkedin"
+      },
+      {
+        "platform": "Email",
+        "url": "mailto:d.manoj628633@gmail.com",
+        "icon": "fas fa-envelope"
+      }
+    ]
+  },
+  "hero": {
+    "badge": {
+      "icon": "fas fa-circle-check",
+      "text": "Available for opportunities"
+    },
+    "greeting": "Hello, I'm",
+    "name": "Manoj D",
+    "description": "I am a <strong>[Your Profession]</strong> focused on building practical, reliable solutions. Replace this text with a short introduction about your work, strengths, and interests.",
+    "typingPhrases": [
+      "[Primary Role]",
+      "[Technical Specialization]",
+      "[Another Professional Strength]"
+    ],
+    "stats": [
+     
+      {
+        "icon": "fas fa-diagram-project",
+        "value": "XX+",
+        "label": "Projects"
+      },
+      {
+        "icon": "fas fa-code",
+        "value": "XX+",
+        "label": "Technologies"
+      },
+      {
+        "icon": "fas fa-code",
+        "value": "XX+",
+        "label": "Skills"
+      }
+    ],
+    "buttons": [
+      {
+        "text": "View My Work",
+        "href": "#projects",
+        "style": "primary",
+        "icon": "fas fa-arrow-right"
+      },
+      {
+        "text": "Contact Me",
+        "href": "#contact",
+        "style": "secondary",
+        "icon": "fas fa-envelope"
+      }
+    ],
+    "specialties": [
+      "Power BI" ,
+      "[Specialty 2]",
+      "[Specialty 3]",
+      "[Specialty 4]",
+      "[Specialty 5]"
+    ],
+    "floatingIcons": [
+      "fab fa-python",
+      "fas fa-database",
+      "fas fa-cloud"
+    ]
+  },
+  "about": {
+    "sectionTag": "Get to know me",
+    "title": "About Me",
+    "subtitle": "A short overview of my background and professional interests.",
+    "story": {
+      "icon": "fas fa-user",
+      "title": "My Story",
+      "subtitle": "Background and professional journey",
+      "paragraphs": [
+        "Write your professional introduction here. Mention your current role, background, and the type of work you do.",
+        "Describe your approach to solving problems, the domains you work in, and the kind of projects you enjoy building.",
+        "Add any other relevant details such as career goals, collaboration interests, or professional values."
+      ]
+    },
+    "expertiseCards": [
+      {
+        "icon": "fas fa-code",
+        "title": "[Area of Expertise 1]",
+        "description": "Describe what you build or deliver in this area."
+      },
+      {
+        "icon": "fas fa-server",
+        "title": "[Area of Expertise 2]",
+        "description": "Describe your experience and practical capabilities."
+      }
+    ],
+    "skills": {
+      "title": "Technical Skills",
+      "subtitle": "Technologies, tools, and platforms I work with.",
+      "programmingLanguages": [
+        {
+          "name": "Python",
+          "level": "Advanced",
+          "percentage": 85
+          
+          
+        },
+        {
+          "name": "[Language 2]",
+          "level": "Intermediate",
+          "percentage": 70
+        },
+        {
+          "name": "[Language 3]",
+          "level": "Familiar",
+          "percentage": 55
+        }
+      ],
+      "visualizationTools": [
+        "[Framework / Tool 1]",
+        "[Framework / Tool 2]"
+      ],
+      "databases": [
+        "[Database 1]",
+        "[Database 2]"
+      ],
+      "libraries": [
+        "[Library 1]",
+        "[Library 2]"
+      ]
+    }
+  },
+  "experiences": [
+    {
+      "company": "[Company Name]",
+      "logo": "🏢",
+      "position": "[Job Title]",
+      "period": "Month YYYY - Present",
+      "location": "City, Country",
+      "type": "Full-time",
+      "description": "Summarize your responsibilities and the purpose of your role.",
+      "achievements": [
+        "Describe a measurable result or important contribution.",
+        "Describe another responsibility, delivery, or improvement."
+      ],
+      "technologies": [
+        "[Technology 1]",
+        "[Technology 2]"
+      ]
+    },
+    {
+      "company": "[Company Name]",
+      "logo": "🏢",
+      "position": "[Job Title]",
+      "period": "Month YYYY - Present",
+      "location": "City, Country",
+      "type": "Full-time",
+      "description": "Summarize your responsibilities and the purpose of your role.",
+      "achievements": [
+        "Describe a measurable result or important contribution.",
+        "Describe another responsibility, delivery, or improvement."
+      ],
+      "technologies": [
+        "[Technology 1]",
+        "[Technology 2]"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Kgisl Institute of technology",
+
+      "Qualification": " Bachelor of Engineering (B.E.) / Undergraduate",
+
+      "field": "Computer Science and Engineering",
+
+      "period": "2022 - 2026",
+
+      "location": "Coimbatore,Tamil Nadu",
+
+      "grade": "80%",
+
+      "description": "Relevant Coursework:Database Management Systems (DBMS), Python Programming,and Computer Networks."
+    },
+    {
+      "institution": "Saratha Matriculation Higher Secondary School",
+
+      "Qualification": "Higher Secondary Certificate (HSC) / 12th Grade",
+
+      "field": "Computer Science",
+      "period": "2020 - 2022",
+      "location": "Gobichettipalayam,Tamil Nadu",
+      "grade": "92.5% ",
+      "description": "Relevant Subjects: Mathematics, Computer Science, Physics, and Chemistry."
+    },
+    {
+      "institution": "Saratha Higher Secondary School",
+      "Qualification": "Secondary School Leaving Certificate (SSLC) / 10th Grade",
+      "field": "General Education",
+      "period": "2019 - 2020",
+      "location": "Gobichettipalayam,Tamil Nadu",
+      "grade": "98.8 %",
+      "description": "Academic Foundation : Completed secondary education under the Tamil Nadu State Board in English Medium."
+    }
+  ],
+  "certifications": [
+    {
+      "name": "[Certification Name]",
+      "issuer": "[Issuing Organization]",
+      "date": "Month YYYY",
+      "credentialId": "[Credential ID or blank]",
+      "credentialUrl": "https://example.com/credential"
+    },
+    {
+      "name": "[Certification Name]",
+      "issuer": "[Issuing Organization]",
+      "date": "Month YYYY",
+      "credentialId": "[Credential ID or blank]",
+      "credentialUrl": "https://example.com/credential"
+    },
+    {
+      "name": "[Certification Name]",
+      "issuer": "[Issuing Organization]",
+      "date": "Month YYYY",
+      "credentialId": "[Credential ID or blank]",
+      "credentialUrl": "https://example.com/credential"
+    }
+  ],
+  "projects": {
+    "sectionTag": "What I've built",
+    "title": "Projects",
+    "subtitle": "Selected projects, implementations, and technical work.",
+    "items": [
+      {
+        "id": "project-1",
+        "title": "[Project Name]",
+        "category": "Backend Development",
+        "image": "fa-server",
+        "description": "Explain what the project does, who it is for, and the problem it solves.",
+        "highlights": [
+          "Important feature or implementation detail.",
+          "Another notable capability or result."
+        ],
+        "technologies": [
+          "[Language]",
+          "[Framework]",
+          "[Database]"
+        ],
+        "links": [
+          {
+            "text": "Source Code",
+            "url": "https://github.com/your-username/project",
+            "icon": "fab fa-github"
+          },
+          {
+            "text": "Live Demo",
+            "url": "https://example.com",
+            "icon": "fas fa-external-link-alt"
+          }
+        ]
+      }
+     
+    ]
+  },
+  "publications": [
+    {
+      "title": "AI  Powered  Student  Dropout  Prediction  and  Personalized  Learning  System",
+      "publisher": "MSW Management Journal",
+      "date": "March, 2026",
+      
+      "url": "https://mswmanagementj.com/index.php/home/article/view/1855",
+      "description": "The research presents an AI-powered system that identifies students at risk of dropping out by analyzing attendance, academic performance, learning activities, and financial data. It categorizes students into low, medium, and high-risk levels and provides personalized learning support through student, teacher, and parent dashboards. The system aims to identify academic difficulties early, improve student engagement, and reduce dropout rates."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "MS. JAYASHREE S",
+      "role": "Assistant Professor",
+      "organization": "Kgisl Institute of technology",
+      "photo": "images/project guide.jpg",
+      "quote": "Manoj demonstrated a good understanding of real-world educational challenges through his AI-powered student dropout prediction project. The idea is relevant to today's education system, with a practical approach to identifying at-risk students and supporting personalized learning."
+    }
+  ],
+  "languages": [
+    {
+      "name": "1.Tamil"
+    },
+    {
+      "name": "2.English" 
+    },
+    {
+      "name": "3.Kanada" 
+    },
+    {
+      "name": "4.Hindi" 
+     
+      
+    }
+    
+  ],
+  "interests": [
+    "Badminton",
+    "Chess",
+    "Technnology and Innovation ",
+    "Continuous Learning"
+  ],
+  "resume": {
+    "enabled": true,
+    "file": "assets/Resume.pdf",
+    "label": "Download Resume",
+    "description": "Download a copy of my resume."
+  },
+  "contact": {
+    "sectionTag": "Get in touch",
+    "title": "Contact Me",
+    "subtitle": "Have a project or opportunity in mind? Send me a message.",
+    "methods": [
+      {
+        "title": "Email",
+        "value": "d.manoj628633@gmail.com",
+        "link": "mailto:d.manoj628633@gmail.com",
+        "icon": "fas fa-envelope"
+      },
+      {
+        "title": "Phone",
+        "value": "+91 6383485924",
+        "link": "tel:+910000000000",
+        "icon": "fas fa-phone"
+      },
+      {
+        "title": "Location",
+        "value": "Gobichettipalayam,Erode",
+        "link": "Gobichettipalayam,Erode",
+        "icon": "fas fa-location-dot"
+      },
+      {
+        "title": "LinkedIn",
+        "value": "linkedin.com/manojd03",
+        "link": "https://www.linkedin.com/in/manojd03/",
+        "icon": "fab fa-linkedin"
+      }
+    ],
+    "services": [
+      {
+        "name": "Programming",
+        "icon": "fas fa-code"
+      },
+      {
+        "name": "Database",
+        "icon": "fas fa-database"
+      },
+      {
+        "name": "Big Data",
+        "icon": "fas fa-cloud"
+      }
+    ]
+  },
+  "footer": {
+    "avatar": {
+      "enabled": true,
+      "name": "Manoj D",
+      "title": "Your Professional Title",
+      "image": "images/profile-photo.jpg"
+    },
+    "description": {
+      "enabled": true,
+      "text": "A short professional statement describing your work and areas of focus."
+    },
+    "sections": [
+      {
+        "title": "Navigation",
+        "links": [
+          {
+            "text": "About",
+            "url": "#about"
+          },
+          {
+            "text": "Experience",
+            "url": "#experience"
+          },
+          {
+            "text": "Projects",
+            "url": "#projects"
+          },
+          {
+            "text": "Contact",
+            "url": "#contact"
+          }
+        ]
+      },
+      {
+        "title": "Connect",
+        "links": [
+          {
+            "text": "GitHub",
+            "url": "https://github.com/your-username"
+          },
+          {
+            "text": "LinkedIn",
+            "url": "https://www.linkedin.com/in/manojd03/"
+          }
+        ]
+      }
+    ],
+    "social": {
+      "enabled": true,
+      "title": "Follow Me",
+      "links": [
+        {
+          "platform": "GitHub",
+          "url": "https://github.com/your-username",
+          "icon": "fab fa-github"
+        },
+        {
+          "platform": "LinkedIn",
+          "url": "https://www.linkedin.com/in/manojd03/",
+          "icon": "fab fa-linkedin"
+        }
+      ]
+    },
+    "copyright": {
+      "enabled": true,
+      "year": "2026",
+      "text": "Manoj D. All rights reserved.",
+      "madeWith": true,
+      "madeWithIcon": "fas fa-heart",
+      "madeWithText": "Built with care"
+    }
+  },
+  "settings": {
+    "loadingScreen": {
+      "text": "Loading portfolio..."
+    },
+    "animations": {
+      "enabled": true,
+      "duration": 1000
+    },
+    "theme": {
+      "name": "dark",
+      "primaryColor": "#06b6d4"
+    }
+  },
+  "experienceSection": {
+    "sectionTag": "Career journey",
+    "title": "Experience",
+    "subtitle": "Professional roles, responsibilities, and selected contributions."
+  }
+}
